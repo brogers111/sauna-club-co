@@ -1,7 +1,7 @@
 // Pre-opening announcement strip, placed directly below each page's hero.
 // Desktop repeats the text enough times to cover the widest screens; mobile
 // shows it once, centered. Only the first copy is read aloud.
-export function AnnouncementBanner({ text = "Opening this Holiday Season" }: { text?: string }) {
+export function AnnouncementBanner({ text = "Opening January 2027" }: { text?: string }) {
   return (
     <div className="flex items-center justify-center gap-12 overflow-hidden bg-cream px-6 py-4 whitespace-nowrap md:justify-start">
       {Array.from({ length: 24 }, (_, index) => (
